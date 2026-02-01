@@ -1,0 +1,5 @@
+{
+  "name": "Streak Master Lite",
+  "description": "Snapchat-style streak tracker with local storage and AI motivation.",
+  "requestFramePermissions": []
+}
